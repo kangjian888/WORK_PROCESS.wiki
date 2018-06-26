@@ -1,3 +1,1 @@
-Welcome to the WORK_PROCESS wiki!
-!!DAY SUMMARY
-!!WEEK SUMMAYR
+# This is the summary of Jimmy's work
