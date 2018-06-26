@@ -1,0 +1,1 @@
+This is the weekly update. It must be edited in the Friday. It include three things. This week's work, next week plan and important progress of this week. The plan will include the each day's plan of next week. ![](https://www.upsidelearning.com/blog/wp-content/uploads/2011/08/12-Top-Learning-Technology-Media-Links-Weekly-Digest-26.jpg)
