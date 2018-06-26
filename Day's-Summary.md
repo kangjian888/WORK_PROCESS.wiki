@@ -1,0 +1,1 @@
+This is the day's summary file. Jimmy will update his work every day. The content of the module includes today's plan and finished status. And some details will be added if it is necessary. ![sun and moon](https://michaelquinnphotography.files.wordpress.com/2014/07/sun-moon-together.jpg)
