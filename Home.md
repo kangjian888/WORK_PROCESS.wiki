@@ -1,0 +1,3 @@
+Welcome to the WORK_PROCESS wiki!
+！DAY SUMMARY
+! WEEK SUMMAYR
